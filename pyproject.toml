@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kyc-name-matching-python"
+version = "0.1.0"
+description = "Compare the name on an ID document with the name someone typed. Handles accents, word order, initials and missing middle names."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+keywords = ["kyc", "name-matching", "fuzzy-matching", "id-verification", "jaro-winkler", "onboarding", "ekyc"]
+
+[project.scripts]
+name-match = "name_match.__main__:main"
+
+[tool.setuptools]
+packages = ["name_match"]
